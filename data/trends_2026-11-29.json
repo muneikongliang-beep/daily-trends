@@ -1,0 +1,486 @@
+{
+  "date": "2026-11-29",
+  "collected_at": "2026-11-29T02:49:32.292322",
+  "items": [
+    {
+      "source": "hatena_hotentry",
+      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+      "summary": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+      "link": "https://togetter.com/li/2776191",
+      "summary": "価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めて… 64 users Speaker Deck kana🤓okamura @UIasOntology 話題..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
+      "summary": "アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…"
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "「乙女ゲーム」という言葉が広まったのは2001～2002年だという2chのログ｜ちゆ12歳",
+      "link": "https://note.com/tiyu/n/nf9fff74208ab",
+      "summary": "概要最近、こういうポストを見かけました。 URLリプ欄には、次のような反論が多かったです。 「乙女ゲームの元祖『アンジェリーク』の発売は1994年で、その頃には『BLゲーム』は無かった」 しかし、この反論は話が噛み合っていないと思います。 というのも、確かに『アンジェリーク』の発売は1994年ですが、そのころは「..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "キノコの炊き込みごはん〜鳥羽シェフ神レシピの頂点、炊飯器に天照大神が降臨した - 食いだおれ白書",
+      "link": "https://food-war-bible.hatenablog.jp/entry/toba-kinoko-rice",
+      "summary": "鳥羽周作シェフが伝授する、秋の幸を詰め込んだ炊き込みごはん。 ご本人が「これまで作ったなかで一番うまいかも。和食屋さんで出てきたらヤバイ」と自画自賛する一品だが、そんな生やさしいもんじゃない。 炊飯器の蓋を開けた瞬間、舞茸、しめじ、エリンギの香りが立ち上がる。 ひと口食べれば、きのこの旨味、鶏肉の脂..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "プレミアムライトノベルの冒頭を小説編集の経験者が添削したらどうなるか",
+      "link": "https://anond.hatelabo.jp/20261128222311",
+      "summary": "Xのライトノベル界隈でいま「プレミアムライトノベル」が話題だ。 元々は小説を編集部に持ち込むことの是非に関する話題だったのだが、持ち込み肯定派の方が議論の相手、プロの編集者や商業デビュー済の小説家に対して、仕事のスタンスを見下したり、小説のクオリティが低いと批判したりを繰り返していた。 結果、「じゃ..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "link": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "summary": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "高市首相〝関文科相は法的に問題ない〟発言　政治学者が猛批判「ひどい。総理大臣がこんなこと言っていいのか」 | 東スポWEB",
+      "link": "https://www.tokyo-sports.co.jp/articles/-/411464",
+      "summary": "高市首相〝関文科相は法的に問題ない〟発言　政治学者が猛批判「ひどい。総理大臣がこんなこと言っていいのか」 政治学者で神戸学院大学教授の中野雅至氏が２８日、関西テレビ「ドっとコネクト」に出演。問責決議案否決を受け、関芳弘文科大臣の続投を明言した高市早苗首相を激しく批判した。 問責決議案は関氏が政治資..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "リファクタリング再入門 - AI時代の価値考察",
+      "link": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
+      "summary": "JJUG CCC 2026 Fall, Room A&amp;B 13:15 - 14:00 セッション資料"
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "海外「なぜ日本はそんなことを…？」 J-POPが世界的ブームを逃した理由がたった一言で説明され議論に",
+      "link": "https://pandora11.com/blog-entry-5936.html",
+      "summary": "米国の音楽賞、第69回グラミー賞のノミネートが 11月16日（現地時間）に発表され、今回新たに創設された 「最優秀アジア・ポップ音楽パフォーマンス賞」には、 日本からBABYMETALとLiSAの楽曲が選ばれました。 なお、日本のほか、韓国のIVEとKiiiKiii、 フィリピンのBINIとSB19が名を連ねています。 この件を受け、ネッ..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "「ホラーではないのに恐ろしい」30年以上引きこもる兄を描いた『名前のない病気』、家族が抱える問題の描写があまりにもリアルで、最後まで心揺さぶられる",
+      "link": "https://togetter.com/li/2776273",
+      "summary": "村井理子 @Riko_Murai 機能不全家族で育った人、実家に今も住む中年から高齢の兄弟姉妹がいる、実家から逃げるように出た人は、ちょっと読んでみてほしい…… x.com/Riko_Murai/sta… 2026-11-28 10:08:02 村井理子 @Riko_Murai 私の兄も長く実家にいたりしたので、わかりみが深すぎた。兄ものというジャンルがあるかどうか..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "ドカ食いダイスキ！ もちづきさん・第26話 | ヤングアニマルWeb",
+      "link": "https://younganimal.com/episodes/05424c309e2c9",
+      "summary": "ABJマークは、この電子書店・電子書籍配信サービスが、著作権者からコンテンツ使用許諾を得た正規版配信サービスであることを示す登録商標(登録番号第6091713号)です。ABJマークの詳細、ABJマークを掲示しているサービスの一覧はこちら。 https://aebs.or.jp/"
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある - AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261128-481441/",
+      "summary": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある 個人開発者のThijs Simonian氏は11月17日、『マインクラフト』にて地球上のあらゆる土地を実寸大で再現する非公式プロジェクト「WorldCraft」を発表した。 個人開発者のThijs S..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "「研究費0円」理系の大学教員の2割、学会出席への旅費は自腹も　上位20%に資金の76%集中 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOSG313YF0R30C26A8000000/",
+      "summary": "【この記事でわかること】・研究者の台所事情が苦しい理由とは・英誌「ネイチャー」掲載料は1本いくら？・米欧中と日本の教授、年収や待遇の差は？"
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+      "link": "https://togetter.com/li/2776106",
+      "summary": "なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文字列としてコピーして使用できるという事実を意外と知らない 2026-11-28 12:00:03 なゆえんじん @nayuengin 補足：これはPowerToys（Microsoft公式の無料ツール）のText Extractorの機能..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "銚子のサバ加工ピンチ、今年すでに６社倒産「サバイバルゲームの状態」…輸入価格や資材高騰で採算悪化",
+      "link": "https://www.yomiuri.co.jp/economy/20261128-GYT1T00078/",
+      "summary": "【読売新聞】　塩焼きや干物などサバの加工業が盛んな千葉県銚子市で、水産加工業者がピンチに陥っている。円安による輸入価格や資材の高騰などで採算が悪化し、倒産企業が今年だけで６社に上る。関係者は「地元の基幹産業がこのままでは立ちゆかなく"
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "高市首相が脱法スキームで企業献金を受け取っていた〈大阪の建設会社グループから総額3000万円〉 | 週刊文春",
+      "link": "https://bunshun.jp/denshiban/articles/b15352",
+      "summary": "高市早苗首相（65）が大阪府内の建設会社グループ4社から総額3000万円に及ぶ企業献金を受け取っていたことが「週刊文春」の取材で分かった。政治資金規正法が規制する上限額を逃れるための脱法的な企業献金の疑いがある。 問題となるのは、高市氏が代表を務める「自民党奈良県第二選挙区支部」だ。2025年分の政治資金収..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "10年以上、睡眠に課金してきた私の暫定ベスト。｜ハヤカワ五味",
+      "link": "https://note.com/hayakawagomi/n/n682bacc31330",
+      "summary": "※この記事にはAmazonのアフィリエイトリンクが含まれています。アフィリエイトの収益は、全てハヤカワ五味によるロボ普及活動に充てられるためドンドン踏みましょう！ 私は昔からかなり睡眠環境にお金をかけていて、大学の卒業記念には30万円くらいのマットレスを買った。 大学在学中から起業していたこともあり、睡眠時..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "link": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "summary": "はじめに 近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目に..."
+    },
+    {
+      "source": "hatena_hotentry",
+      "title": "中年オタクだが最近若い奴らへの憎しみが止まらない時がある",
+      "link": "https://anond.hatelabo.jp/20261128192419",
+      "summary": "秋葉原に行くたびに、あるいはオタク系のイベントに足を運ぶたびに、胸の奥から黒いものが湧き上がってくる。 もはや嫌悪を通り越して、純粋な敵意や憎悪に近い。 カップル連れ。若い男と女が腕を組んで、あるいはただ並んで歩いているだけで、俺の視界に入ってくる。 親子連れさえいる。子供を連れてメイドカフェの前で..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/11/28/5843.html",
+      "summary": "ガジェット全般、サイエンス、宇宙、音楽、モータースポーツetc... 電気・ネットワーク技術者。実績媒体Engadget日本版, Autoblog日本版, Forbes JAPAN他 ウクライナ中部・ポルタヴァに住む高校2年生の少年が、ドローンがGPSや遠隔操縦に頼らずに目的地まで飛行することを可能にするAI支援型自動操縦システムを開発した..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
+      "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
+      "summary": "アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え…"
+    },
+    {
+      "source": "hatena_it",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "link": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "summary": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示されていました。 それを見た瞬間カッとなりましたが..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "人類はまだWin+Shift+Tで画像に表示された文字をOCRでコピー出来ることを知らない…ただしMicrosoft PowerToysを入れる必要がある",
+      "link": "https://togetter.com/li/2776106",
+      "summary": "なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文字列としてコピーして使用できるという事実を意外と知らない 2026-11-28 12:00:03 なゆえんじん @nayuengin 補足：これはPowerToys（Microsoft公式の無料ツール）のText Extractorの機能..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "リファクタリング再入門 - AI時代の価値考察",
+      "link": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
+      "summary": "JJUG CCC 2026 Fall, Room A&amp;B 13:15 - 14:00 セッション資料"
+    },
+    {
+      "source": "hatena_it",
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "link": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "summary": "はじめに 近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目に..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "iPhoneやアンドロイドは脆弱…！「最強のOS」の名前",
+      "link": "https://gendai.media/articles/-/173207",
+      "summary": "iPhoneやアンドロイドのOSは脆弱…！世界のサイバーセキュリティ界で認められた「最強のOS」の名前 サイバー業界で議論を巻き起こす「亜種OS」「これがそうですよ。使い始めて3年ぐらいになります」 そう言いながら、投資家の一人が差し出したのは1台のスマートフォン。一見するとごく普通の携帯電話だが、持ち主いわく、..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
+      "link": "https://anond.hatelabo.jp/20261129001818",
+      "summary": "「女がコンテンツを廃らせる原因が研究で証明された！！」ってアンフェ達が嬉ションしてるのでAIに真偽を聞いてみた https://posfie.com/@Acg3C2/p/bOMoG6E AIからの返事: 部分的に事実に基づいているが、「研究で完全解説」とされる内容はかなり誇張・飛躍している。 実際のレゴの調査内容 レゴは「レゴ フレンズ」を開..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "なぜ、Rustは未来永劫普及しないと言えるのか？",
+      "link": "https://zenn.dev/pdfractal/articles/b554fa07e969cc",
+      "summary": "ChatGPTが一般公開された2022年を境として比較すると、2019年から2022年までのRustの利用率の上昇幅は年平均約2.03ポイントであるのに対し、2022年から2026年までの上昇幅は年平均約2.18ポイントです。Rustの利用率は着実に伸びており、C言語との差も縮まっていますが、生成AIという従来には存在しなかった強力な追い風..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "なぜ、RustがAI時代に覇権言語になる可能性が割と高いのか？",
+      "link": "https://zenn.dev/pdfractal/articles/b8f699c229d42a",
+      "summary": "はじめに 本稿は「面倒で難しい」と評されがちなRustがなぜLLM AI時代において覇権言語になり得るのかを整理します。結論を先に述べれば「Rustが人間に優しいから」ではなく「Rustが機械と現実に優しいから」という方向で勝ち筋が生まれます。ここで言う覇権は単一言語への収束を断言する意味ではなく基幹領域での採用が..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "アングラ・自由・非検閲プライバシー関連や情報収集のリンク・メモ集｜モロホスト厨",
+      "link": "https://note.com/molohostchu/n/n009e357ba1fa",
+      "summary": "※有料のものに関してはエアプなので注意 アングラサイト・コミュニティや非規制サイト同士でも、まったく異なる目的や考えで行動している。 そのためブラックなものからクリーンなもので玉石混合である。 共通していることの多い目的の表現の自由やプライバシーを共通の目的とし、共に協力し合っている アングラ情報の収..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "ESP32の横長液晶を4種のレトロ調の置き時計にするソフト「Phosphor」 - FabScene（ファブシーン）",
+      "link": "https://fabscene.com/new/make/phosphor-waveshare-esp32-s3-touch-lcd-3-49-retro-desk-clock-firmware/",
+      "summary": "横長の液晶を載せたESP32のボードを、時計やネットラジオ、ゲームを備えた卓上の小物に変えるソフトが「Phosphor」として公開された。作ったのはMelih Koray氏で、机に置く画面が欲しくてボードを買い、ソフト一式を書いたという。2026年11月20日に最初のバージョンをGitHubで公開し、11月24日のv2.0.3まで更新を重ねて..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
+      "link": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+      "summary": "※この投稿は米国時間 2026 年 11 月 18 日に、Google Cloud blog に投稿されたものの抄訳です。 ここ数か月、エージェント ループに関する議論が活発化しているのを目の当たりにしてきました。私にとって、現実は次のようにシンプルです。それは、プロンプト エンジニアリングが個々のタスクからシステム設計へと移行す..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "あけおめLINE 傾向とその対策",
+      "link": "https://speakerdeck.com/nasa9084/yapc-tokyo-2026",
+      "summary": "@ YAPC::Tokyo 2026"
+    },
+    {
+      "source": "hatena_it",
+      "title": "GitHub - melihkoray/phosphor: Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer.",
+      "link": "https://github.com/melihkoray/phosphor",
+      "summary": "Phosphor turns the Waveshare ESP32-S3-Touch-LCD-3.49, a 640×172 bar display, into a retro desk gadget: a clock, weather, internet radio, timers, pixel scenes to leave running, three games and a few small tools. Every page is drawn four times, as an old vacuum-fluorescent display (VFD), C64-style,..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "生成AIは知的労働能力を「ドーピング」することはできるが、「定着」させることはできない - 渋谷駅前で働くデータサイエンティストのブログ",
+      "link": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
+      "summary": "先日のことですが、以下のNature Human Behavior掲載論文がSNSで話題になっているのを見かけました。 最初に見た時はそれほど反応が伸びていなかったんですが、後日メディアで取り上げられたことで再度バズっていたのでした。 既に様々な媒体で解説記事が出ているので何番煎じになるかもはや分からない有様ですが、自分..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "summary": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev",
+      "link": "https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/",
+      "summary": "はじめに GitHub Actions に workflow dependency lockfile が導入された。 .github/workflows/actions.lock に、workflow が依存する action とその commit SHA を記録しておく仕組みである。 lockfile と聞いてまず気になったのは、lockfile と workflow 定義がずれたときの挙動だ。例えば pnpm であれば、pnpm instal..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog",
+      "link": "https://blog.kushii.net/archives/2026/11/28/194645",
+      "summary": "2011年に始まったISUCON。わたしは立ち上げからISUCON13まで運営の主担当をやってきました。2026年の開催でその運営からも退くことになり、無事にイベントも終わったのでキリがよいところで色々書き残しておきます。 15年もやっていると忘れていることも結構あって、今のうちに成り立ちや各回の運営や、引き継ぎの経緯を..."
+    },
+    {
+      "source": "hatena_it",
+      "title": "CQRS+ES実践ガイド / CQRS+ES Practice Guide",
+      "link": "https://speakerdeck.com/nrslib/cqrs-es-practice-guide",
+      "summary": "JJUG CCC 2026 Fall の講演資料です CQRS+ES を実践するために必要な、実装の手法からモデリング、各種落とし穴の対策等をお話しています イベント概要：https://jjug.doorkeeper.jp/events/199505 CQRS+ES実践ガイド：https:/…"
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
+      "link": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+      "summary": "社内向けや取引先向けの Web アプリケーションを、セキュリティグループの IP 許可リストで守っていることは多いと思います。ところが、在宅勤務や外出先の利用者のように送信元の IP を固定できない人が増えると、IP 制限だけでは運用がしんどくなります。そこで、登録済みの IP からの接続か、クライアント証明書を持っているかのいずれかの条件で通信を許可するという要件を考えます。 クライアントにも証明書を出させて検証する TLS を mTLS（相互 TLS）と呼び、Amazon CloudFront では利用者と CloudFront の間の mTLS を viewer mTLS として使..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
+      "link": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
+      "summary": "普段書いているC言語のプログラムで疑問に思ったことはないでしょうか？ #include で使われる標準ライブラリの実体は、どこにある？ main関数が呼ばれるまで、誰がどんなことをしている？ printf関数は、どうやって文字を画面に出している？ この記事では、組み込み用のPerl言語処理系「microperl」を自作OSに組み込み、起動するとPerlのシェルが使える「PerlOS」を作る手順を解説します。 最初はC言語で自作OSの数十行のコードを書いて、仮想環境QEMUを用いてシリアルコンソール経由で文字を表示できるところから始めます。printfが存在しないベアメタ..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "link": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "summary": "近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-Middle 攻撃） の前では、従来の SMS や認証アプリを使った 2 段階認証すら突破されてしまいます。実際、金..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
+      "link": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
+      "summary": "「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
+      "link": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
+      "summary": "こんにちは。AWS ソリューションアーキテクトの北川です。 Innovation Sandbox on AWS（以下 ISB）は、期限付きの AWS サンドボックス環境をセルフサービスで払い出し、使い終わったら自動でクリーンアップして再利用する仕組みを構築できる AWS ソリューションです。前回の v1.3 については Innovation Sandbox on AWS v1.3 がリリースされました！ で紹介しました。 2026 年 11 月 24 日にリリースされた v1.4 は、公式の告知で「A governed place to build with AI」と銘打たれています。サ..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
+      "link": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
+      "summary": "Google の『Site Reliability Engineering』第2版に、「Safety Engineering for SRE with STPA and CAST」という章が加わりました。STAMP/STPA はシステム安全工学から生まれた考え方と分析手法で、Google では2021年に社内研修が始まり、2025年の SREcon では Google Maps への適用事例も紹介されています（STPA: Teaching a New Way to Prevent Outages at Google）。こうした流れと、STPA を SRE の実務にどう使うかは、STAMP..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+      "link": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
+      "summary": "GitHub ActionsではGITHUB_TOKENで権限が足りない場合、PAT（Personal Access Token）やGitHub App Token（Installation Access Token）を使います。PATに比べるとGitHub App Tokenはだいぶマシですが、Private Keyの管理が課題になります。そこで GATES というソフトウェアを作ってみたので紹介します。 GitHub App Tokenをワークフロー内で直接生成するには、GitHub AppのPrivate Keyをワークフローへ渡すのが一般的です。actions/create-gi..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
+      "link": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
+      "summary": "Claudeにコードを書かせると、頼んでもない挙動をしれっと足してくることよくあって、「頼まれていないことはやるな」って書いても全然効いている感じがしないですよね。 Claudeはどうしても頼まれていなくても自分が考える良いものにしようとする「欲」が強いように感じます。 どうも、しもちです。 こういうときによく言われるのが「プロンプトは禁止じゃなくて肯定形で書け」というやつです。本当に効くのか疑問だったので実験してみました。 Pythonの標準ライブラリだけで、CSVをグループ別に集計するCLI csvsumを新しく作らせました。 以下の内容で依頼してみました。 --group-byと-..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
+      "link": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
+      "summary": "ポート開放なしで、外からアクセスできる自宅ファイルサーバーを構築したので、構成をご紹介します。 この記事は、こんな人に向けています。 外部から接続できる自宅サーバーをなるべく安く構築したいが、ポート開放や認証まわりが不安な人 PC が余っていた 外から接続できるファイルサーバーが欲しかった せっかくなら認証周り（Auth0）も触ってみたかった ※ 記事執筆時点での価格 外から入る経路を作る主な手段を比べると、次のようになります。 一番の理由は Auth0 に触れてみたかった からです。 今回は個人で利用するファイルサーバーのため、Auth0 は必須ではありません。Access はログイン..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
+      "link": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
+      "summary": "つい先日、知り合いがメールの受け取りを「キャッチオール」にしてみたそうです。 キャッチオールとは？ 特定の宛先（ローカル部）を決めず、ドメイン全体に届いたメールをまるごと受け取る設定のこと。 すると、1 時間も経たないうちに迷惑メールが数十通届き、しかもそのすべてが詐欺メールだったとのこと。 「キャッチオールでも迷惑メールフィルターや SPF などの認証は動いているはずなのに、なぜすり抜けて受信箱に入ってしまうんだろう？」 気になったので、実際に届いたデータをもとに、詐欺メールがフィルターを突破する仕組みと、それに対する判定ロジックの作り直し方を書いていきます。 まずは、どんなメールが届..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
+      "link": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
+      "summary": "Claude Codeに実装やレビュー対応を任せていると、作業の途中でちょっと別のことを聞きたくなったり、別の案も試したくなったりすることがあります。 また、テストやCIが終わるのを待っている間に手が止まってしまうことも多いです。 そういった時に使えるコマンドがClaude Codeにはいくつか用意されていますが、/btw、/branch、/forkなど名前が似ていて最初はどれを使えばいいか迷いました。 今回は普段よく使っているものを中心にそれぞれの違いと使い分けをまとめてみました。 作業を止めずに横から質問することができるコマンドです。 回答は画面に小さく表示されてメインの作業はそのま..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "アウトプットの「質」ってじゃあなんなんだよ",
+      "link": "https://zenn.dev/watany/articles/1efe3adea67dd5",
+      "summary": "登壇にしてもブログにしても「やれば偉い」ってオチにすればみんなハッピーなんだけど、それはそれとして自分のために時間を使ってくれている受け手には失望して欲しくないし、何かを得てもらいたくないですか？面倒なので以降は、共感できる方だけ読み進めてください。 他にもあるかもしれませんが、1番近いなと思うものを選んでください 公式ドキュメントからの逸脱はあるか？ - 差分や制約があると面白い - ドキュメント外のナレッジは知りたい 公式ドキュメントの逸脱を見つけられたか？ - できると書いてあるのに実はできないところはみんな知りたい 変な前提 - 社内proxy、マイナーOS、廃課金環境など環境を..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
+      "link": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+      "summary": "こんにちは。11月より、Algomaticでエンジニアをしているひさふるです。 最近、AIに関連するワードで\"オントロジー\"という用語をよく耳にします。 「オントロジーを使えば企業のデータを文脈としてAIに理解させられる」のように説明されることも多く、AI時代の企業のデータの持ち方として今非常に注目されています。AIの会社を名乗る我々Algomaticでも、オントロジーの活用は避けては通れず、今様々な領域でオントロジー活用にチャレンジしています。 しかしこの\"オントロジー\"、概念自体が非常に複雑であり、また人によって\"オントロジー\"が指す範囲が異なることもあるため解説記事を見てもその本質..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
+      "link": "https://zenn.dev/codehex/articles/33bc6ee330b880",
+      "summary": "Meta の個人向け AI エージェント「Muse」を使い込んでいくうちに、どうしても欲しくなった仕組みがあります。Slack でメンションされた瞬間や、GitHub でリリースが出た瞬間に、そのまま Muse を動かすことです。 執筆時点（2026 年 11 月）で僕が調べた範囲では、Muse を外部イベントで即座に動かす仕組みを公開している例は見当たりませんでした。（でもいつかはリリースされそう...?） そして、これを見てください！！ これまでは、みんな定期実行のタスクを組んで、10 分おきに Slack や GitHub を見に行かせています。これでも動くには動くんですが、最大 ..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Claude Code のセキュリティ、2026年11月時点のベストプラクティス（サンドボックス・権限・MCP）",
+      "link": "https://zenn.dev/happy_elements/articles/27e14ff6754044",
+      "summary": "Claude に実行を任せた Bash コマンドは、Claude Code を起動したマシンの上で、自分のユーザー権限で動きます。Mac のターミナルで起動したなら、その Mac です。サンドボックスをオンにしても動く場所は同じで、変わるのは、実行中のコマンドがアクセスできるファイルと通信先の制限です。 2026 年 11 月時点の公式ドキュメントと changelog をもとに、Claude Code CLI の権限ルール、Bash サンドボックス、MCP の設定をサンプルとチェックリストにまとめました。認証情報を使わずに、ダミーファイルで読み取り制限を確認する手順も載せています。 実..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方",
+      "link": "https://zenn.dev/mediaforce/articles/27df1f22a00546",
+      "summary": "株式会社メディアフォースでエンジニアをしている池田です。自社プロダクトの開発を担当しています。 弊社の開発チームは、設計や実装にClaude Codeを利用しています。 周りのエンジニアに勧められたことをきっかけに、最近はMatt PocockのSkillsを利用しています。 このSkillsは2026年春頃から話題になっていたgrill-me（grilling）を含んだスキル集です。 仕様の曖昧さを排除しながら設計できる便利さを感じつつも、質問の多さに疲れたり、途中で仕事の進め方を見失ったりと、時折使いこなせていないと感じることも出てきました。 そこで、公式ドキュメントや彼の発言、実際..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Claude Code の /ship を図解する",
+      "link": "https://zenn.dev/peoplex_blog/articles/claude-code-ship",
+      "summary": "PeopleX でプロダクト開発をしている Aki です🚀 Claude Code に /ship というスキルがベータ版としてリリースされました。コミットと push、PR の作成、レビューと修正、マージかクローズまでの見張りを、1つのセッションで受け持つスキルです。 私は普段、自作のスキルと Claude Desktop の Auto-fix を組み合わせて、PR を出してからボットの指摘に対応するまでをほぼ同じ流れで回しています。 自分の流れと何が違うのかを確かめるため、Claude Code の実行ファイルに組み込まれている /ship のプロンプトを読み出し、/ship を打っ..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
+      "link": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
+      "summary": "Claude Code は、VSCode の拡張機能で使うのが好きだ。 Markdown が見やすく、コードも Git の変更差分もその場で見られる。 パネルを横に並べられるので、セッション同士が隠れない。VSCode から離れずに済む。 ただ、セッションを5つほど並べると困ることが出てくる。 一番困ったのは、パネルの見出しが短くて、どれが何の作業をしているのか一目で分からないことだった。 一時期はメモ帳にパネルの並び順と同じ順で、それぞれ何をしているかを書いていた。 困りごとはほかにもあった。 どれが自分の返事を待っているのか、パネルを1つずつ見て回らないと分からない Slack を読..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "JSConf JP 2026 公開資料・Xアカウントリンクまとめ",
+      "link": "https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026",
+      "summary": "2026/11/22(日)で開催された JSConf JP 2026に関する、現時点での公開資料と X アカウントリンクをまとめました。 よろしければご活用ください。 この記事は、個人ブログへ投稿した記事の転載です。 登壇社名および登壇者名は敬称略させていただいています。 x アカウントについては、以下のように確認できたものを記載しております。 JSConf JP 公式サイトに記載のプロフィールと一致している 当イベントで登壇されることに言及されている スライドに記載されている リンクの間違い等ありましたらコメントいただけると助かります🙏 ※公式サイトでも資料がリンクされていましたが、気..."
+    },
+    {
+      "source": "zenn_trend",
+      "title": "著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話",
+      "link": "https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7",
+      "summary": "こんにちは。コロンビア大学の博士課程でシステムセキュリティ・形式検証の研究をしている Koukyosyumei です。 今回は、ざっくり言うと、Rust製の有名なOSSをLean 4で形式検証するベンチマークを作っていたら、思いがけず実際のセキュリティ脆弱性をいくつも発見してしまった、という話です。 現在私がやっているプロジェクトの一つに、RustのWebアプリケーションをLean 4で形式検証できるフレームワーク h5i があります。h5iは、RustのWebフレームワークであるAxumをベースに、アプリケーションの重要なロジックをLean 4に変換し、認可、データの分離、ビジネスロジ..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
+      "link": "https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "本記事は「AIに奪われない力＝権力」シリーズのA（20代・若手プレイヤー向け）です。\n全体の考え方は シリーズ総論 をご覧ください。\n\n■ この記事はこんな人におすすめ\n\n本やスクールで勉強しているのに、仕事で成長している実感がない20代のエンジニア\n「今の仕事は雑務ば..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
+      "link": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nダイエットアプリを入れては消す、を何度も繰り返してきました。\n理由はいつも同じで、体重計に乗るのがつらくなるからです。\n昨日より 0.4kg 増えているだけで気持ちが折れて、記録が止まり、そのままアプリを開かなくなります。\nそこで、体重を一切記録しないダイエット..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
+      "link": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n職場の Copilot Chat ユーザーが、仕事の途中に「利用上限に達した。今までと同じ使い方ができるのかな」とちょっとザワつき始めた2026年11月。\nこの利用上限通知の背景にあるのが、フェアユース（fair use）と言われる制限です。\n本記事で扱うのは、..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "エンジニアが見落としがちな5つのアウトプット ～ Qiita・生成AIを活用した実践方法 ～",
+      "link": "https://qiita.com/ayatokura/items/bb2c22e6254cd702ab2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "こんにちは。職業「戸倉彩」です。\n技術コミュニティ の魅力は、多様な知識や経験、価値観を持つ人たちが出会い、互いに刺激を受けながら成長できることにあると感じています。一人ひとりの視点を尊重し、日々の気づきや新たな挑戦にも価値を見いだせる文化を育んでいきたい。そんな思いから、..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
+      "link": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話\n前回、中学生のときに「型情報で式を区切る」というアイデアで自作言語 Zenith を紹介しました。あれから1年弱。その方式は捨てました。今はレベル宣言という別の仕組みで、括弧な..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます",
+      "link": "https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "広がるPyxelのコミュニティ\nPyxel（ピクセル）は、ドット絵を描いたり、ファミコン風の音を鳴らしたりできるPython向けのゲームエンジンです。公開から8年、ゲームやアプリの制作に使っていただいています。\nおかげさまで、GitHubのスターも19,000まであと少し..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "初めての re:Invent に行ってきます！",
+      "link": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n初めて AWS re:Invent へ現地参加します！\n今回は、個人ではなく所属する会社の一メンバーとして参加することになっています。\nまずは、このような素晴らしい機会をいただいたことに感謝したいです、ありがとうございます。\nre:Invent 及び、いわゆる「..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
+      "link": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nSkill、便利ですよね\nただ、普段の仕事で使うMicrosoft 365 CopilotくんでもSkillを使いたい！と思っても、環境によってはSkill機能が使えないこともあるかと思います。\nじゃあどうするか・・・。\n毎回、OneDrive上のSkillを探..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
+      "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "Claude Code GitHub Actionsを今日、改めて導入したんですが、めっちゃ便利！\n\nドキュメントはこちら。\nざっと図にするとこんな感じ。\n\nじつは、これ、AnthropicのAPIだけじゃなく、AmazonBedrockでも使えます！\n知らなかった〜\n..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "「自分でやった方が早い」が部下を育てない ― 新人リーダーの壁と「自分を超える部下」のつくりかた【権力シリーズB】",
+      "link": "https://qiita.com/Nao52/items/44e3911cb090e90768d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "本記事は「AIに奪われない力＝権力」シリーズのB（新人リーダー・チームリーダー向け）です。\n全体の考え方は シリーズ総論 をご覧ください。\n\n■ この記事はこんな人におすすめ\n\n新しくリーダーになった、またはチームを任されたエンジニア\n「自分でやった方が早い」と感じて、..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」を使ったらほぼ解決した",
+      "link": "https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nClaude CodeのOpus 5.5、気を抜くと英語で喋りだす、、！\nこの対策として、みのるんさんの「claude-code-japanese-guard」を導入して数日経ちました。自分の環境では、急に英語で返ってくることがほとんどなくなりました。\n前から英..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "MarkItDown で Excel の設計書を Claude に渡したら、取り消し線で消した機能を「できます」と答えた話（2026年版）",
+      "link": "https://qiita.com/ntaka329/items/2cfccd4bb5476e61ebe4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nGMOコネクトの永田です。\n仕事で Excel の設計書を Claude に読ませたら、行ごと取り消し線で消してある項目を、設計書にあるものとして回答してきました😇\nその環境には openpyxl が無く、取り消し線を区別しない読み取りの道具で xlsx を読ん..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
+      "link": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\n2026年11月27日に、Amazon Neptune Analytics の新しいグラフの種類として Neptune Graph Sessions が GA しました。\n\n私は個人的に Neptune が好きで、最近は AI-DLC のようなチーム開発の文..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた",
+      "link": "https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "はじめに\nRUNTEQにてプログラミングを学習中のイリエイです。\nカリキュラムでRails基礎の学習をしていた時の話しです。\nカリキュラム内のRailsの管理画面で、掲示板を作成日で検索できる機能を実装しました。\n最初は「開始日以降」「終了日以前」の条件を書けば終わりだと..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
+      "link": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "この手の画像が目に入った瞬間、どれだけ優れているように見えるテキストだったとしても即座に回れ右するんですが、一般的にはそうでもないんですかね？\n\nせめてもう少しくらいAI臭さを隠す努力くらいしてほしい。"
+    },
+    {
+      "source": "qiita_popular",
+      "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
+      "link": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "GitHub Trending から、日本の開発者に役立ちそうなリポジトリを毎日ピックアップしてお届けします。\n\n🆕 初登場（First Timers）\n今日初めてトレンド入りしたリポジトリ。\n（該当なし）\n\n🔁 常連（Repeat Performers）\n過去にもトレ..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "2027 Japan All AWS Credentials Engineersを目指してMicrocredentials「AWS アプリケーションネットワークの実証」を受けてみた",
+      "link": "https://qiita.com/haniwa_qiita/items/9d14fe2e42195cb038ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "目次\n\nはじめに（きっかけ）\n\n対象となる10個の Microcredentials\n\nAWS Microcredentials とは？\n「AWS アプリケーションネットワークの実証」の概要\n\n実際に受けてみた感想・所感\n\n1. 調べながら進めてOKだが、AI なしで..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "プレイングマネージャーから抜け出せない人が見落としている3つの視点 ― 権力を「大きく」し、腐らせないために【権力シリーズC】",
+      "link": "https://qiita.com/Nao52/items/d058c43b52d3a115a240?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "本記事は「AIに奪われない力＝権力」シリーズのC（部長以上を目指す30〜40代向け）です。\n全体の考え方は シリーズ総論 をご覧ください。\n\n■ この記事の位置づけ\n先に正直にお伝えします。私自身は、まだ部長以上の立場を経験していません。\nそのため、この記事は「部長とし..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "React JSXでのmapの作法(アロー関数)",
+      "link": "https://qiita.com/polymetisoutis/items/5fc821a2c7822b165975?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "問題が何処かまったく分からない・・・\nReactをとある教材で学習中、JSX内でmapを使う場面があり、\nCardを配列の要素分、画面に表示させる局面があった\n\n上記教材\nセクション6: コンポーネントの分割方法(Atomic Design)\n34.Pageの作成\nで..."
+    },
+    {
+      "source": "qiita_popular",
+      "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+      "link": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "summary": "初めに\n前回の記事では、Oracle AI Data Platform（以下 AIDP）の Notebook で External Catalog の受注データを集計し、結果を Standard catalog の Delta 表 default.default.sora..."
+    }
+  ]
+}
